@@ -3,7 +3,7 @@ Vastus: Et koostada dokumente.
 Kuidas saab Excelis andmeid korrastada, et neid oleks lihtsam analüüsida?
 Vastus: Filteri või sorteerimise abil.
 Mis vahe on interneti ja lokaalse arvuti vahel, kui sa salvestad faile?
-Vastus:
+Vastus: Internet on üks suur võrk, kus on teised arvutid ja lokaalses võrkus on vähem arvute ja on väiksem.
 Mis on programmeerimises “muutuja” ja milleks seda kasutatakse?
 Vastus:
 Kuidas saab digimaailmas andmeid turvaliselt hoida või jagada?
