@@ -7,4 +7,4 @@ Vastus: Internet on üks suur võrk, kus on teised arvutid ja lokaalses võrkus 
 Mis on programmeerimises “muutuja” ja milleks seda kasutatakse?
 Vastus: Muutuja siseldab andmesi, mida programmerija tahab seal hoida. Kasutatakse et hoida vajalikku andmesi ja saada nende juurde ligipääsu koodis.
 Kuidas saab digimaailmas andmeid turvaliselt hoida või jagada?
-Vastus:
+Vastus: Faile võib hoida turvaliselt näiteks pilves või oma isikliku serveri peal.
