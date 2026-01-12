@@ -7,4 +7,4 @@ Vastus:Failid, mis salvestatakse lokaalselt, jäävad sinu arvuti kõvakettale j
 Mis on programmeerimises “muutuja” ja milleks seda kasutatakse?
 Vastus:Muutuja on andmesalvestuskoht arvutiprogrammis, kuhu saab ajutiselt panna väärtusi (nt numbreid, teksti) ja neid hiljem kasutada või muuta programmi käigus.
 Kuidas saab digimaailmas andmeid turvaliselt hoida või jagada?
-Vastus:
+Vastus:Andmeid saab turvaliselt hoida ja jagada, kasutades parooliga kaitstud faile, krüpteerimist, pilveteenuseid koos õigustega, turvalisi jagamislinke ning regulaarselt varundades.
