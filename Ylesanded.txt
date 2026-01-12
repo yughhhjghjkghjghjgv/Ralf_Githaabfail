@@ -5,6 +5,6 @@ Vastus: Filteri või sorteerimise abil.
 Mis vahe on interneti ja lokaalse arvuti vahel, kui sa salvestad faile?
 Vastus: Internet on üks suur võrk, kus on teised arvutid ja lokaalses võrkus on vähem arvute ja on väiksem.
 Mis on programmeerimises “muutuja” ja milleks seda kasutatakse?
-Vastus:
+Vastus: Muutuja siseldab andmesi, mida programmerija tahab seal hoida. Kasutatakse et hoida vajalikku andmesi ja saada nende juurde ligipääsu koodis.
 Kuidas saab digimaailmas andmeid turvaliselt hoida või jagada?
 Vastus:
