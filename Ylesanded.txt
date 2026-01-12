@@ -1,7 +1,7 @@
 Milleks kasutatakse Wordi tekstidokumendis lisaks kirjutamisele?
 Vastus: Kasutatakse ka veel teksti parandamiseks ja illustreerimiseks 
 Kuidas saab Excelis andmeid korrastada, et neid oleks lihtsam analüüsida?
-Vastus:
+Vastus:Andmeid saab sortida, filtreerida, kasutada tabeleid ja pivot-tabeleid, grupeerida ning vormindada tingimuslikult, et neid oleks lihtsam lugeda ja analüüsida.
 Mis vahe on interneti ja lokaalse arvuti vahel, kui sa salvestad faile?
 Vastus:
 Mis on programmeerimises “muutuja” ja milleks seda kasutatakse?
