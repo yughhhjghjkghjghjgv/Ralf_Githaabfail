@@ -3,7 +3,7 @@ Vastus: Kasutatakse ka veel teksti parandamiseks ja illustreerimiseks
 Kuidas saab Excelis andmeid korrastada, et neid oleks lihtsam analüüsida?
 Vastus:Andmeid saab sortida, filtreerida, kasutada tabeleid ja pivot-tabeleid, grupeerida ning vormindada tingimuslikult, et neid oleks lihtsam lugeda ja analüüsida.
 Mis vahe on interneti ja lokaalse arvuti vahel, kui sa salvestad faile?
-Vastus:
+Vastus:Failid, mis salvestatakse lokaalselt, jäävad sinu arvuti kõvakettale ja neid saab kasutada ilma internetita. Internetis salvestatud failid (nt pilves) on kättesaadavad kõikjalt, kus on internetiühendus, ja neid saab jagada teistega reaalajas.
 Mis on programmeerimises “muutuja” ja milleks seda kasutatakse?
 Vastus:
 Kuidas saab digimaailmas andmeid turvaliselt hoida või jagada?
