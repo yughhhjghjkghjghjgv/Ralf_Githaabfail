@@ -5,6 +5,6 @@ Vastus:Andmeid saab sortida, filtreerida, kasutada tabeleid ja pivot-tabeleid, g
 Mis vahe on interneti ja lokaalse arvuti vahel, kui sa salvestad faile?
 Vastus:Failid, mis salvestatakse lokaalselt, jäävad sinu arvuti kõvakettale ja neid saab kasutada ilma internetita. Internetis salvestatud failid (nt pilves) on kättesaadavad kõikjalt, kus on internetiühendus, ja neid saab jagada teistega reaalajas.
 Mis on programmeerimises “muutuja” ja milleks seda kasutatakse?
-Vastus:
+Vastus:Muutuja on andmesalvestuskoht arvutiprogrammis, kuhu saab ajutiselt panna väärtusi (nt numbreid, teksti) ja neid hiljem kasutada või muuta programmi käigus.
 Kuidas saab digimaailmas andmeid turvaliselt hoida või jagada?
 Vastus:
