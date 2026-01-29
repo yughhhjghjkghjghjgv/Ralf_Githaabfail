@@ -7,4 +7,4 @@ Vastus:lokaalne arvuti on sinu seadmes, internetipõhine salvestus on pilves.
 Mis on programmeerimises “muutuja” ja milleks seda kasutatakse?
 Vastus:andmete salvestamiseks ja muutmiseks programmis.
 Kuidas digimaailmas andmeid turvaliselt hoida või jagada?
-Vastus:
+Vastus:paroolide, krüpteerimise ja turvaliste teenuste abil.
