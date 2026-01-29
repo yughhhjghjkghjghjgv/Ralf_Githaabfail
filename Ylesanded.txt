@@ -5,6 +5,6 @@ Vastus:sortimise, filtreerimise ja tabelite abil.
 Mis vahe on interneti ja lokaalse arvuti vahel, kui sa salvestad faile?
 Vastus:lokaalne arvuti on sinu seadmes, internetipõhine salvestus on pilves.
 Mis on programmeerimises “muutuja” ja milleks seda kasutatakse?
-Vastus:
-Kuidas saab digimaailmas andmeid turvaliselt hoida või jagada?
+Vastus:andmete salvestamiseks ja muutmiseks programmis.
+Kuidas digimaailmas andmeid turvaliselt hoida või jagada?
 Vastus:
