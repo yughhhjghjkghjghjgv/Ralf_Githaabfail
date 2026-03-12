@@ -5,6 +5,6 @@ Vastus: Saab teha tabeli nende jaotamiseks
 Mis vahe on interneti ja lokaalse arvuti vahel, kui sa salvestad faile?
 Vastus: Pilve laadides saab neid vaadata ka mujalt kuid lokaalselt salvestades on need ainult sellel arvutil.
 Mis on programmeerimises “muutuja” ja milleks seda kasutatakse?
-Vastus:
+Vastus: Seda kasutatakse selleks, et hoida ja kasutada väärtusi programmis, mida saab hiljem muuta või kasutada arvutustes.
 Kuidas saab digimaailmas andmeid turvaliselt hoida või jagada?
 Vastus:
