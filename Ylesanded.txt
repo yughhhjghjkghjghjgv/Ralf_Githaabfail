@@ -3,7 +3,7 @@ Vastus: Kujundamiseks
 Kuidas saab Excelis andmeid korrastada, et neid oleks lihtsam analüüsida?
 Vastus: Saab teha tabeli nende jaotamiseks
 Mis vahe on interneti ja lokaalse arvuti vahel, kui sa salvestad faile?
-Vastus:
+Vastus: Pilve laadides saab neid vaadata ka mujalt kuid lokaalselt salvestades on need ainult sellel arvutil.
 Mis on programmeerimises “muutuja” ja milleks seda kasutatakse?
 Vastus:
 Kuidas saab digimaailmas andmeid turvaliselt hoida või jagada?
