@@ -1,7 +1,7 @@
 Milleks kasutatakse Wordi tekstidokumendis lisaks kirjutamisele?
 Vastus: Kujundamiseks
 Kuidas saab Excelis andmeid korrastada, et neid oleks lihtsam analüüsida?
-Vastus:
+Vastus: Saab teha tabeli nende jaotamiseks
 Mis vahe on interneti ja lokaalse arvuti vahel, kui sa salvestad faile?
 Vastus:
 Mis on programmeerimises “muutuja” ja milleks seda kasutatakse?
