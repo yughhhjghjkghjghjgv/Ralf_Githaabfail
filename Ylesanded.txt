@@ -7,4 +7,4 @@ Vastus: Pilve laadides saab neid vaadata ka mujalt kuid lokaalselt salvestades o
 Mis on programmeerimises “muutuja” ja milleks seda kasutatakse?
 Vastus: Seda kasutatakse selleks, et hoida ja kasutada väärtusi programmis, mida saab hiljem muuta või kasutada arvutustes.
 Kuidas saab digimaailmas andmeid turvaliselt hoida või jagada?
-Vastus:
+Vastus: tuleb neid krüpteerida voi siis läbi git cmd uksteisele edastama kasutades branche.
