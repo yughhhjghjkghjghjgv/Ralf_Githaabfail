@@ -3,7 +3,7 @@ Vastus:Vormindamine, pildid, tabelid, õigekiri.
 Kuidas saab Excelis andmeid korrastada, et neid oleks lihtsam analüüsida?
 Vastus:Sorteerimine, filtreerimine, valemid.
 Mis vahe on interneti ja lokaalse arvuti vahel, kui sa salvestad faile?
-Vastus:
+Vastus:Lokaalne = ainult sinu arvutis, internet = ligipääs kõikjal.
 Mis on programmeerimises “muutuja” ja milleks seda kasutatakse?
 Vastus:
 Kuidas saab digimaailmas andmeid turvaliselt hoida või jagada?
