@@ -7,4 +7,4 @@ Vastus:Lokaalne = ainult sinu arvutis, internet = ligipääs kõikjal.
 Mis on programmeerimises “muutuja” ja milleks seda kasutatakse?
 Vastus:Andmete hoidmise koht.
 Kuidas saab digimaailmas andmeid turvaliselt hoida või jagada?
-Vastus:
+Vastus:Paroolid, krüpteerimine, turvalised platvormid
