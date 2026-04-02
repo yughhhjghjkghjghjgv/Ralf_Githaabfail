@@ -5,6 +5,6 @@ Vastus:Sorteerimine, filtreerimine, valemid.
 Mis vahe on interneti ja lokaalse arvuti vahel, kui sa salvestad faile?
 Vastus:Lokaalne = ainult sinu arvutis, internet = ligipääs kõikjal.
 Mis on programmeerimises “muutuja” ja milleks seda kasutatakse?
-Vastus:
+Vastus:Andmete hoidmise koht.
 Kuidas saab digimaailmas andmeid turvaliselt hoida või jagada?
 Vastus:
